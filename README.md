@@ -24,29 +24,27 @@
 ## ⚡ CURRENTLY EXECUTING
 
 ```bash
-piush@fedora:~$ ./status --verbose
+piush@dev:~$ ./status --verbose
 
   [ACTIVE]   GramVarsha AI — SIH26074 · Team Hexadecimal
              └─ block → panchayat weather downscaling · XGBoost + kriging
                 ├─ explainable forecasts (TreeSHAP) · FastAPI · Next.js
                 └─ crop advisories in Marathi / Hindi / English · live
 
-  [ACTIVE]   PromptOpt — final-year mini project
+  [DONE]     PromptOpt — TY mini project
              └─ vague prompt → structured, token-efficient prompt
                 └─ rule-based optimizer · LoRA fallback · eval harness
 
-  [OSS]      42 merged PRs across 31 repos
-             └─ now: numba — spurious warnings from pruned branches (#10368)
+  [OSS]      50 merged PRs across 36 repos
+             └─ now: numba — no warnings from dead-branch-pruned code (#10878)
 
   [DONE]     AI Intern @ Capabl
              └─ DevFlow Agent — 4-agent LLM orchestrator · provider fallback chain
 
-  [LOCKED]   GSoC 2027 — Mesa / PSF  (ML/RL/AI Integration track)
-
-  [SYSTEM]   Fedora Linux 44 · KDE Plasma 6 · Catppuccin Mocha · Dell G15
+  [SYSTEM]   KDE Plasma 6 · Catppuccin Mocha · Dell G15
              └─ yes, this matters
 
-piush@fedora:~$ █
+piush@dev:~$ █
 ```
 
 ---
@@ -59,7 +57,7 @@ piush@fedora:~$ █
 | 🤖 | **[DevAgent-Flow](https://github.com/piush365/DevAgent-Flow)** | Multi-agent LLM orchestrator — 4 specialized agents, provider fallback chain | `Python` `Flask` `LangGraph` `Groq` `Gemini` `OpenRouter` | ![DEPLOYED](https://img.shields.io/badge/DEPLOYED-00C851?style=flat-square&logoColor=white) |
 | 📚 | **[Diploma Dost](https://github.com/piush365/Diploma-Dost)** · [live](https://piush365.github.io/Diploma-Dost/) | Open-source PWA for diploma engineering students — 9 contributors, 9 forks | `React` `Vite` `Supabase` `PWA` | ![LIVE](https://img.shields.io/badge/LIVE-00C851?style=flat-square&logoColor=white) |
 | ⚡ | **[Flash Sale System](https://github.com/piush365/flashstrike)** | Load-tested to 2,000 concurrent users (k6) — zero overselling | `Java` `Spring Boot` `Kafka` `Redis` `Docker` | ![SHIPPED](https://img.shields.io/badge/SHIPPED-0088FF?style=flat-square&logoColor=white) |
-| 🧪 | **[PromptOpt](https://github.com/piush365/PromptOpt)** | Rewrites vague prompts into structured, token-efficient ones — and measures if it helps | `Python` `FastAPI` `spaCy` `Sentence-Transformers` `LoRA` | ![WIP](https://img.shields.io/badge/IN_PROGRESS-FF6600?style=flat-square&logoColor=white) |
+| 🧪 | **[PromptOpt](https://github.com/piush365/PromptOpt)** | Rewrites vague prompts into structured, token-efficient ones — and measures if it helps | `Python` `FastAPI` `spaCy` `Sentence-Transformers` `LoRA` | ![COMPLETED](https://img.shields.io/badge/COMPLETED-0088FF?style=flat-square&logoColor=white) |
 | 🧠 | **[BERT-LSTM Sentiment](https://github.com/piush365/marathi-political-sentiment)** | BERT with LSTM units inside the encoder layers — sentiment on IMDB & TweetEval | `Python` `PyTorch` `Transformers` | ![RESEARCH](https://img.shields.io/badge/RESEARCH-8E75B2?style=flat-square&logoColor=white) |
 
 ---
@@ -114,7 +112,6 @@ piush@fedora:~$ █
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora_Linux-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
 ![KDE](https://img.shields.io/badge/KDE_Plasma_6-1D99F3?style=for-the-badge&logo=kde&logoColor=white)
 
 ---
@@ -156,6 +153,6 @@ piush@fedora:~$ █
 
 <div align="center">
 <pre>
-  [ ships or it didn't happen · 9.0 GPA · fedora btw ]
+  [ ships or it didn't happen ]
 </pre>
 </div>
