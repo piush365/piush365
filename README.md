@@ -4,7 +4,7 @@
 <img src="./profile/Programming_Computer.svg" width="100%" alt="coding" />
 </td>
 <td valign="middle">
-<img src="./profile/piush_ascii_banner.svg" width="100%" alt="PIUSH" />
+<img src="./profile/Gemini_Generated_Image.png" width="100%" alt="PIUSH" />
 </td>
 </tr>
 </table>
